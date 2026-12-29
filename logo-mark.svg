@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="an-mark-arc" x1="15" y1="60" x2="82" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#816CF8" />
+      <stop offset="52%" stop-color="#7680F9" />
+      <stop offset="100%" stop-color="#48B5F9" />
+    </linearGradient>
+    <linearGradient id="an-mark-dash" x1="6" y1="50" x2="94" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#816CF8" />
+      <stop offset="100%" stop-color="#48B5F9" />
+    </linearGradient>
+    <radialGradient id="an-mark-halo" cx="50" cy="50" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10D6F2" stop-opacity="0.82" />
+      <stop offset="52%" stop-color="#10D6F2" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10D6F2" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="44" stroke="url(#an-mark-dash)" stroke-width="2" stroke-dasharray="7.2 6.6" stroke-linecap="round" opacity="0.45" />
+  <circle cx="50" cy="50" r="28" fill="url(#an-mark-halo)" opacity="0.52" />
+  <path d="M 18.76 41.04 A 32.5 32.5 0 1 0 67.22 22.44" stroke="url(#an-mark-arc)" stroke-width="8.4" stroke-linecap="round" />
+  <circle cx="78.7" cy="34.74" r="4.6" fill="#7C6AF6" />
+  <circle cx="50" cy="50" r="11.2" fill="#10D6F2" />
+</svg>

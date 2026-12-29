@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <style>
+    .outer-ring { opacity: 0.42; }
+    .core-halo { opacity: 0.42; }
+    @media (prefers-color-scheme: dark) {
+      .outer-ring { opacity: 0.52; }
+      .core-halo { opacity: 0.58; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="an-arc" x1="15" y1="60" x2="82" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#816CF8" />
+      <stop offset="52%" stop-color="#7680F9" />
+      <stop offset="100%" stop-color="#48B5F9" />
+    </linearGradient>
+    <linearGradient id="an-dash" x1="6" y1="50" x2="94" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#816CF8" />
+      <stop offset="100%" stop-color="#48B5F9" />
+    </linearGradient>
+    <radialGradient id="an-halo" cx="50" cy="50" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10D6F2" stop-opacity="0.88" />
+      <stop offset="52%" stop-color="#10D6F2" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10D6F2" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle class="outer-ring" cx="50" cy="50" r="44" stroke="url(#an-dash)" stroke-width="2.1" stroke-dasharray="7.2 6.6" stroke-linecap="round" />
+  <circle class="core-halo" cx="50" cy="50" r="28" fill="url(#an-halo)" />
+  <path d="M 18.76 41.04 A 32.5 32.5 0 1 0 67.22 22.44" stroke="url(#an-arc)" stroke-width="8.6" stroke-linecap="round" />
+  <circle cx="78.7" cy="34.74" r="4.8" fill="#7C6AF6" />
+  <circle cx="50" cy="50" r="11.2" fill="#10D6F2" />
+</svg>
