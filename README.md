@@ -1,6 +1,6 @@
 # PromptLab · 提示词调整优化工具
 
-零依赖、开箱即用的单页 Web 工具。双击 [index.html](file:///h:/反重力/prompt-optimizer/index.html) 即可在浏览器本地运行，无需安装依赖或启动后端服务。
+零依赖、开箱即用的单页 Web 工具。双击项目根目录的 [`index.html`](./index.html) 即可在浏览器本地运行，无需安装依赖或启动后端服务。
 
 ## 核心功能
 
@@ -25,6 +25,6 @@
 
 ## 使用方式
 
-直接用现代浏览器打开 `h:\反重力\prompt-optimizer\index.html` 即可。
+克隆或下载本仓库后，直接用现代浏览器打开根目录下的 `index.html` 即可。
 
 > 所有 API Key、历史记录与自定义模板均仅保存在浏览器本地 `localStorage` 中，不会上传到任何第三方服务器。
